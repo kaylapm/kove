@@ -1,0 +1,1283 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KOVE — Sleeve Laptop 3-in-1 &amp; Edge AI Anti-Pengintip untuk Ruang Publik</title>
+  <meta name="description" content="KOVE menggabungkan Kove Sleeve (protective sleeve, ergonomic stand 15°–25°, dan 3-panel privacy screen) dengan Kove Guard AI (Edge AI lokal < 100 MB RAM) untuk melindungi layar dan postur kerjamu di ruang publik.">
+  <meta property="og:title" content="KOVE — Satu Sleeve. Dua Lapis Privasi. Bebas Nugas di Mana Saja.">
+  <meta property="og:description" content="Solusi terpadu hardware sleeve laptop 3-in-1 (PU leather tahan air 13–14 inci) + software Kove Guard AI 100% lokal di perangkat.">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Sticky Top Navigation (Official Brand Name: KOVE + Official Arch Logo) -->
+  <header class="navbar" id="top">
+    <div class="container navbar__inner">
+      <a href="#top" class="brand" aria-label="KOVE Beranda">
+        <img src="logo-kove.svg" alt="Logo resmi KOVE" class="brand__logo brand__logo--arch">
+        <span>KOVE</span>
+        <span class="brand__sub">Sleeve + Guard AI</span>
+      </a>
+
+      <nav aria-label="Navigasi utama">
+        <ul class="nav-links">
+          <li><a href="#sleeve">Kove Sleeve</a></li>
+          <li><a href="#guard-ai">Guard AI</a></li>
+          <li><a href="#demo">Demo AI</a></li>
+          <li><a href="#perbandingan">Perbandingan</a></li>
+          <li><a href="#harga">Harga</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </nav>
+
+      <div class="navbar__actions">
+        <button type="button" class="btn btn--ghost btn--sm" data-download-trigger>Unduh Guard AI</button>
+        <button type="button" class="btn btn--primary btn--sm" data-preorder-trigger>Pesan Sleeve</button>
+        <button type="button" class="nav-toggle" id="navToggle" aria-label="Buka menu navigasi" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+            <line x1="4" y1="7" x2="20" y2="7"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="17" x2="20" y2="17"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+      <div class="mobile-drawer__links">
+        <a href="#sleeve">Kove Sleeve 3-in-1</a>
+        <a href="#guard-ai">Kove Guard AI</a>
+        <a href="#demo">Demo Living Notch</a>
+        <a href="#perbandingan">Perbandingan &amp; Hemat</a>
+        <a href="#harga">Harga &amp; Spesifikasi</a>
+        <a href="#faq">FAQ</a>
+      </div>
+      <div style="display: grid; gap: 8px;">
+        <button type="button" class="btn btn--primary" style="width: 100%;" data-preorder-trigger data-default-product="Kove Fortress">
+          Pesan Paket KOVE (Mulai <span data-kove-campus-price>Rp 249.000</span>)
+        </button>
+        <button type="button" class="btn btn--secondary" style="width: 100%;" data-download-trigger>
+          Unduh Kove Guard AI (<span data-kove-version>v0.1.0</span>)
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. Hero Ekosistem KOVE -->
+    <section class="hero" id="hero">
+      <div class="container hero__grid">
+        <div>
+          <div class="eyebrow">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            <span>Privasi Ganda · Sleeve 3-in-1 + Edge AI Lokal</span>
+          </div>
+
+          <h1 class="hero__title">
+            Satu Sleeve.<br>
+            Dua Lapis Privasi.<br>
+            <span class="hero__title-accent">Bebas Nugas di Mana Saja.</span>
+          </h1>
+
+          <p class="hero__desc">
+            <strong>KOVE</strong> menyatukan solusi fisik <strong>Kove Sleeve</strong> — tersedia dalam paket hemat <strong>Kove Campus (Rp 249 rb)</strong> hingga paket lengkap 3-in-1 <strong>Kove Fortress (Rp 450 rb)</strong> — dengan aplikasi pendamping <strong>Kove Guard AI</strong> untuk mendeteksi pengintip di belakang layar serta menjaga postur langsung dari laptopmu.
+          </p>
+
+          <div class="hero__ctas">
+            <button type="button" class="btn btn--primary btn--lg" data-preorder-trigger data-default-product="Kove Fortress">
+              <span>Pilih Paket — Mulai Rp 249 rb</span>
+            </button>
+            <button type="button" class="btn btn--secondary btn--lg" data-download-trigger>
+              <span>Unduh Guard AI (Gratis)</span>
+            </button>
+          </div>
+
+          <div class="hero__meta-note">
+            <span class="hero__meta-item"><strong>2 Paket: Kove Campus (Rp 249 rb) &amp; Kove Fortress (Rp 450 rb)</strong></span>
+            <span aria-hidden="true">•</span>
+            <span class="hero__meta-item" data-kove-fit>Laptop 13–14 inci</span>
+            <span aria-hidden="true">•</span>
+            <span class="hero__meta-item">Keduanya termasuk Kove Guard AI</span>
+          </div>
+
+          <div class="hero__trust-grid">
+            <div class="trust-pill">
+              <span class="trust-pill__icon" aria-hidden="true">🛡️</span>
+              <span>3-in-1: Sleeve + Stand + Privacy</span>
+            </div>
+            <div class="trust-pill">
+              <span class="trust-pill__icon" aria-hidden="true">💧</span>
+              <span>PU Leather Tahan Air &amp; Magnet</span>
+            </div>
+            <div class="trust-pill">
+              <span class="trust-pill__icon" aria-hidden="true">🧠</span>
+              <span>Edge AI Lokal &lt; 100 MB RAM</span>
+            </div>
+            <div class="trust-pill">
+              <span class="trust-pill__icon" aria-hidden="true">✓</span>
+              <span>Garansi Cacat 6 Bulan</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero Interactive 3-in-1 Kove Sleeve Visual Switcher -->
+        <div class="sleeve-showcase">
+          <div class="sleeve-showcase__top">
+            <div class="demo-controls-label">
+              <span class="live-pulse" aria-hidden="true"></span>
+              <span>Eksplor 3 Fungsi dalam Paket Kove Fortress</span>
+            </div>
+            <span class="sleeve-price-pill">
+              Mulai <span data-kove-campus-price>Rp 249.000</span> (Campus) · <span data-kove-fortress-price>Rp 450.000</span> (Fortress)
+            </span>
+          </div>
+
+          <div class="sleeve-mode-tabs" role="tablist" aria-label="Pilih mode Kove Sleeve">
+            <button type="button" class="sleeve-mode-btn is-active" data-sleeve-mode="privacy" role="tab" aria-selected="true">3-Panel Privacy</button>
+            <button type="button" class="sleeve-mode-btn" data-sleeve-mode="stand" role="tab" aria-selected="false">Stand 15°–25°</button>
+            <button type="button" class="sleeve-mode-btn" data-sleeve-mode="sleeve" role="tab" aria-selected="false">Protective Sleeve</button>
+          </div>
+
+          <div class="sleeve-stage">
+            <img
+              id="heroSleeveImg"
+              src="images/sleeve-privacy.png"
+              alt="Kove Sleeve dengan 3 panel lipat (kiri, kanan, belakang) dan bagian atas terbuka terpasang di laptop 13–14 inci"
+            >
+            <div class="sleeve-stage__badge">
+              <div>
+                <strong id="heroSleeveTitle">Foldable 3-Panel Privacy Screen (Kiri, Kanan, Belakang)</strong>
+                <span id="heroSleeveDesc">3 panel lipat (kiri, kanan, belakang — bagian atas terbuka lega) menutup sudut pandang samping tanpa meredupkan layar.</span>
+              </div>
+              <span class="sleeve-stage__chip" id="heroSleeveChip">Tanpa Layar Redup</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Masalah Nyata & Data Riset -->
+    <section class="section section--warm" id="masalah">
+      <div class="container">
+        <div class="section-header section-header--center reveal">
+          <div class="eyebrow">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            <span>Kenapa KOVE Dibuat</span>
+          </div>
+          <h2 class="section-title">Nugas di Kafe, Layar Terbuka untuk Semua Orang</h2>
+          <p class="section-subtitle">
+            Mahasiswa dan pekerja WFC makin sering membuka dokumen penting di ruang publik dengan jarak duduk berdekatan, sementara solusi yang ada saat ini tidak praktis.
+          </p>
+        </div>
+
+        <div class="research-grid">
+          <article class="research-card reveal">
+            <h3>Eksperimen "Visual Hacking" [3]</h3>
+            <p class="research-card__sub">
+              Pada eksperimen lingkungan kerja, informasi sensitif di layar laptop ternyata sangat cepat terbaca sekilas oleh orang di sekitar.
+            </p>
+            <div class="stat-bars">
+              <div class="stat-bar-item">
+                <div class="stat-bar-item__head">
+                  <span>Percobaan mengintip data yang berhasil</span>
+                  <span class="stat-bar-item__pct">91%</span>
+                </div>
+                <div class="stat-bar-track">
+                  <div class="stat-bar-fill" style="width: 91%;"></div>
+                </div>
+              </div>
+              <div class="stat-bar-item">
+                <div class="stat-bar-item__head">
+                  <span>Berhasil dalam waktu &lt; 15 menit</span>
+                  <span class="stat-bar-item__pct">49%</span>
+                </div>
+                <div class="stat-bar-track">
+                  <div class="stat-bar-fill" style="width: 49%;"></div>
+                </div>
+              </div>
+            </div>
+            <p class="source-footnote">
+              Rata-rata <strong>3,9 jenis data sensitif</strong> terekam per percobaan [3]. Ruang terbuka seperti kafe membuat posisi duduk berdekatan dan minim pengawasan.
+            </p>
+          </article>
+
+          <article class="research-card research-card--tint reveal">
+            <h3>Kebiasaan Nugas di Ruang Publik</h3>
+            <p class="research-card__sub">
+              Temuan riset mahasiswa di Surabaya menunjukkan aktivitas membawa laptop 13–14 inci ke kafe sudah menjadi rutinitas mingguan.
+            </p>
+            <div class="cafe-kpis">
+              <div class="cafe-kpi">
+                <div class="cafe-kpi__num">±2× / minggu</div>
+                <div class="cafe-kpi__desc">Frekuensi nugas di kafe, rata-rata ±4 jam per kunjungan [1]</div>
+              </div>
+              <div class="cafe-kpi">
+                <div class="cafe-kpi__num">50,2%</div>
+                <div class="cafe-kpi__desc">Proporsi anak muda datang ke kafe untuk kerja atau nugas [2]</div>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="pain-strip">
+          <div class="pain-card reveal">
+            <div class="icon-badge" style="margin-bottom:0;" aria-hidden="true">☀️</div>
+            <p><strong>Filter privasi tempel bikin layar redup permanen:</strong> warna jadi kusam terus-menerus dan merepotkan untuk dilepas-pasang saat butuh layar jernih.</p>
+          </div>
+          <div class="pain-card reveal">
+            <div class="icon-badge" style="margin-bottom:0;" aria-hidden="true">🎒</div>
+            <p><strong>Sleeve, stand, dan filter dibeli terpisah:</strong> total biaya mencapai Rp 529 rb – Rp 1,9 jt, tas jadi penuh dan berat, serta rawan tertinggal.</p>
+          </div>
+        </div>
+
+        <p class="source-footnote">
+          Sumber: [1] Studi Damanik (2025) terhadap 75 mahasiswa Surabaya; [2] Survei GoodStats (2024) terhadap 203 responden, 91% berusia 18–24 tahun; [3] Ponemon Institute, <em>Global Visual Hacking Experimental Study</em> disponsori 3M (2016) — eksperimen di lingkungan kantor, bukan ruang publik.
+        </p>
+      </div>
+    </section>
+
+    <!-- 3. Kove Fortress: Satu Produk, Tiga Fungsi -->
+    <section class="section" id="sleeve">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="eyebrow">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            <span>Produk 01 · Hardware</span>
+          </div>
+          <h2 class="section-title">Kove Fortress: Satu Produk, Tiga Fungsi</h2>
+          <p class="section-subtitle">
+            Dirancang untuk laptop paling umum berukuran <strong>13–14 inci</strong> dengan material <strong>PU leather tahan air</strong> dan <strong>pengunci magnet presisi</strong>. Butuh panel privasinya saja? Tersedia paket ringkas <strong>Kove Campus (Rp 249 rb)</strong>.
+          </p>
+        </div>
+
+        <div class="sleeve-cards-3">
+          <article class="sleeve-feature-card reveal">
+            <div class="sleeve-feature-card__media">
+              <img src="images/sleeve-protective.png" alt="Protective Sleeve Kove berbahan PU leather tahan air">
+            </div>
+            <div class="sleeve-feature-card__body">
+              <span class="sleeve-feature-card__num">FUNGSI 01 · KHUSUS FORTRESS</span>
+              <h3>Protective Sleeve</h3>
+              <p>Bantalan mikro lembut di bagian dalam melindungi bodi laptop 13–14 inci dari benturan, goresan, dan cipratan air di dalam tas ransel.</p>
+            </div>
+          </article>
+
+          <article class="sleeve-feature-card reveal">
+            <div class="sleeve-feature-card__media">
+              <img src="images/sleeve-stand.png" alt="Ergonomic Foldable Stand 15 sampai 25 derajat pada Kove Fortress">
+            </div>
+            <div class="sleeve-feature-card__body">
+              <span class="sleeve-feature-card__num">FUNGSI 02 · KHUSUS FORTRESS</span>
+              <h3>Ergonomic Foldable Stand</h3>
+              <p>Flap belakang dapat dilipat rapi menjadi penyangga berkemiringan <strong>15°–25°</strong> untuk menjaga postur leher tetap tegak dan melancarkan sirkulasi udara.</p>
+            </div>
+          </article>
+
+          <article class="sleeve-feature-card reveal">
+            <div class="sleeve-feature-card__media">
+              <img src="images/sleeve-privacy.png" alt="Foldable 3-Panel Privacy Screen kiri kanan dan belakang">
+            </div>
+            <div class="sleeve-feature-card__body">
+              <span class="sleeve-feature-card__num">FUNGSI 03 · CAMPUS &amp; FORTRESS</span>
+              <h3>Foldable 3-Panel Privacy Screen</h3>
+              <p>3 panel lipat (<strong>kiri, kanan, dan panel belakang</strong> — dengan bagian atas terbuka lega) menutup sudut pandang samping <strong>tanpa meredupkan layar</strong>.</p>
+            </div>
+          </article>
+        </div>
+
+        <!-- Dual Privacy Synergy Bridge -->
+        <div class="dual-bridge reveal">
+          <div>
+            <span class="bento-card__tag">Sinergi Privasi Ganda KOVE</span>
+            <h3 style="margin:0 0 6px; font-size:1.3rem; color:var(--text-strong);">Panel Fisik Menjaga Sisi Samping, Edge AI Menjaga Arah Belakang</h3>
+            <p style="margin:0; font-size:0.94rem; color:var(--text-secondary);">
+              Baik paket <strong>Kove Campus</strong> maupun <strong>Kove Fortress</strong> sama-sama mendapatkan <strong>Kove Guard AI</strong> untuk mengawasi pengintip di belakang layar — sudut yang tidak tertutup sayap samping.
+            </p>
+            <div class="dual-bridge__layers">
+              <span class="layer-pill">1. Panel Lipat Kove → Tutup sisi kiri, kanan &amp; belakang</span>
+              <span class="layer-pill">2. Kove Guard AI → Deteksi pengintip di belakang + pengingat postur</span>
+            </div>
+          </div>
+          <a href="#demo" class="btn btn--primary">Coba Simulasi Guard AI ↓</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Kove Guard AI & Live Interactive Living Notch Simulator -->
+    <section class="section section--warm" id="guard-ai">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="eyebrow">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            <span>Produk 02 · Software Pendamping On-Device</span>
+          </div>
+          <h2 class="section-title">Kove Guard AI: Mendeteksi Pengintip &amp; Postur Langsung di Laptop</h2>
+          <p class="section-subtitle">
+            Bekerja lintas merek laptop Windows 10/11 — bukan terkunci di satu merek bisnis mahal — dengan antarmuka <strong>Living Notch</strong> super ringan di bawah <strong>100 MB RAM</strong>.
+          </p>
+        </div>
+
+        <!-- Interactive Desktop Mockup -->
+        <div class="demo-stage reveal" id="demo" style="margin-bottom: 34px;">
+          <div class="demo-controls-top">
+            <div class="demo-controls-label">
+              <span class="live-pulse" aria-hidden="true"></span>
+              <span>Simulasi Interaktif Living Notch Kove Guard AI (Arahkan kursor ke Notch di atas layar!)</span>
+            </div>
+            <div style="display:flex; gap:8px; flex-wrap:wrap;">
+              <button type="button" class="btn btn--secondary btn--sm" data-open-full-shield>Tes Blur Layar Penuh</button>
+              <button type="button" class="btn btn--primary btn--sm" data-download-trigger>Unduh Aplikasi (<span data-kove-version>v0.1.0</span>)</button>
+            </div>
+          </div>
+
+          <div class="demo-presets" role="group" aria-label="Pilih skenario Living Notch">
+            <button type="button" class="preset-btn is-active" data-sim-state="standby">Aktif (Standby)</button>
+            <button type="button" class="preset-btn" data-sim-state="peeker-blur">Pengintip (Blur)</button>
+            <button type="button" class="preset-btn" data-sim-state="peeker-dark">Mode Gelap</button>
+            <button type="button" class="preset-btn" data-sim-state="slouch">Terlalu Nunduk</button>
+            <button type="button" class="preset-btn" data-sim-state="peek">Fullscreen (Peek 58×5)</button>
+            <button type="button" class="preset-btn" data-sim-state="paused">Dijeda / Off</button>
+          </div>
+
+          <div class="desktop-screen" id="desktopScreen">
+            <div class="notch-anchor">
+              <div class="living-notch is-compact" id="livingNotch" data-state="standby" tabindex="0" role="region" aria-label="Simulasi Kove Living Notch">
+                <div class="notch-peek-hint" aria-hidden="true"></div>
+                <div class="notch-compact-row">
+                  <div class="notch-eyes" id="notchEyes" aria-hidden="true">
+                    <span class="notch-eye" data-eye></span>
+                    <span class="notch-eye" data-eye></span>
+                  </div>
+                  <span class="notch-alert-pill" id="notchAlertPill">
+                    <span class="notch-alert-dot"></span>
+                    <span id="notchAlertText">Aman</span>
+                  </span>
+                </div>
+
+                <div class="notch-panel" id="notchPanel">
+                  <div class="notch-panel__header">
+                    <div class="notch-panel__title-group">
+                      <div class="notch-eyes" aria-hidden="true">
+                        <span class="notch-eye" data-eye></span>
+                        <span class="notch-eye" data-eye></span>
+                      </div>
+                      <span class="notch-panel__name">Kove Guard</span>
+                      <span class="notch-panel__status" id="panelStatusBadge">● Aktif</span>
+                    </div>
+                    <button type="button" class="notch-switch is-on" id="notchPowerToggle" aria-label="Aktif atau jeda proteksi">
+                      <span class="notch-switch__knob"></span>
+                    </button>
+                  </div>
+
+                  <div class="notch-tabs" role="tablist">
+                    <button type="button" class="notch-tab-btn is-active" data-notch-tab="status" role="tab" aria-selected="true">Status</button>
+                    <button type="button" class="notch-tab-btn" data-notch-tab="kamera" role="tab" aria-selected="false">Kamera</button>
+                    <button type="button" class="notch-tab-btn" data-notch-tab="setelan" role="tab" aria-selected="false">Setelan</button>
+                  </div>
+
+                  <div class="notch-tab-pane is-active" data-notch-pane="status">
+                    <p class="notch-status-headline" id="panelHeadline">Aman — hanya wajahmu</p>
+                    <p class="notch-status-sub" id="panelSubtext">Mode Adaptif · 2 FPS ringan saat sendirian</p>
+                    <div class="notch-action-row">
+                      <button type="button" class="notch-mini-btn notch-mini-btn--orange" id="panelQuickPause">Jeda Proteksi</button>
+                      <button type="button" class="notch-mini-btn" id="panelQuickBlur">Tes Blur</button>
+                    </div>
+                  </div>
+
+                  <div class="notch-tab-pane" data-notch-pane="kamera">
+                    <div class="notch-camera-preview">
+                      <div class="camera-face-box">Wajah<br>Utama</div>
+                      <div class="camera-telemetry">
+                        <div>Pitch: <span id="telemetryPitch">-2.4°</span></div>
+                        <div>Jarak Y: <span id="telemetryY">0.46</span></div>
+                        <div>YuNet ONNX: Lokal</div>
+                      </div>
+                    </div>
+                    <div style="font-size: 0.7rem; color: var(--text-muted);">
+                      Semua inferensi berjalan di RAM. Tidak ada gambar dikirim ke internet.
+                    </div>
+                  </div>
+
+                  <div class="notch-tab-pane" data-notch-pane="setelan">
+                    <div class="notch-setting-row">
+                      <span>Tutup layar</span>
+                      <div class="notch-seg" data-seg-group="shieldMode">
+                        <button type="button" class="is-active" data-shield-mode="blur">Blur</button>
+                        <button type="button" data-shield-mode="dark">Gelap</button>
+                      </div>
+                    </div>
+                    <div class="notch-setting-row">
+                      <span>Sudut pandang</span>
+                      <div class="notch-seg" data-seg-group="angleMode">
+                        <button type="button" data-angle-mode="Ketat">Ketat</button>
+                        <button type="button" class="is-active" data-angle-mode="Normal">Normal</button>
+                        <button type="button" data-angle-mode="Lebar">Lebar</button>
+                      </div>
+                    </div>
+                    <div class="notch-setting-row">
+                      <span>Pengingat nunduk</span>
+                      <span style="font-weight: 700; color: var(--orange);">Aktif · Normal</span>
+                    </div>
+                  </div>
+
+                  <div class="notch-panel__footer">
+                    <span>Ctrl+Alt+K · 100% Lokal</span>
+                    <button type="button" id="notchCollapseBtn" style="border:none;background:none;color:var(--text-strong);font-weight:700;cursor:pointer;padding:0;font-size:0.68rem;">Tutup ▲</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="mock-browser">
+              <div class="mock-tabstrip">
+                <div class="mock-tab is-current">
+                  <span class="mock-tab-dot"></span>
+                  <span>Proposal Tugas Akhir — KBT 15</span>
+                </div>
+                <div class="mock-tab">Internet Banking</div>
+                <div class="mock-tab">Dashboard Kampus</div>
+              </div>
+              <div class="mock-urlbar">
+                <span class="mock-url-pill">https://workspace.internal/dokumen-rahasia</span>
+                <span>100% Zoom</span>
+              </div>
+              <div class="mock-workspace">
+                <div class="mock-card">
+                  <div class="mock-card__label">Data Akun &amp; Riset Terproteksi</div>
+                  <div class="mock-card__value">Aktif Dijaga AI</div>
+                  <div class="mock-bars" aria-hidden="true">
+                    <div class="mock-bar" style="height: 44%"></div>
+                    <div class="mock-bar" style="height: 68%"></div>
+                    <div class="mock-bar" style="height: 55%"></div>
+                    <div class="mock-bar" style="height: 88%"></div>
+                    <div class="mock-bar" style="height: 76%"></div>
+                    <div class="mock-bar" style="height: 94%"></div>
+                  </div>
+                </div>
+                <div class="mock-card">
+                  <div class="mock-card__label">Telemetri &amp; Status Edge AI</div>
+                  <div class="mock-code">
+                    <div><span class="mock-code-key">MODEL</span>=<span class="mock-code-val">"YuNet-ONNX-227KB"</span></div>
+                    <div><span class="mock-code-key">UPLOAD</span>=<span class="mock-code-val">"0_BYTES"</span></div>
+                    <div><span class="mock-code-key">STAND_ANGLE</span>=<span class="mock-code-val">"15-25_DEG"</span></div>
+                    <div><span class="mock-code-key">HOTKEY</span>=<span class="mock-code-val">"Ctrl+Alt+K"</span></div>
+                  </div>
+                </div>
+                <div class="mock-doc-banner">
+                  <span>Saat browser di-maximize, notch mengecil jadi <strong>Peek Bar 58×5 px</strong> agar tab di atas tetap bebas diklik.</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="mock-shield" id="mockShield" aria-hidden="true">
+              <div class="shield-glass-card">
+                <div class="shield-glass-card__bar"></div>
+                <h3 class="shield-glass-card__title">Kove Guard AI — Layar Dilindungi</h3>
+                <p class="shield-glass-card__sub" id="mockShieldSubtitle">Pengintip terdeteksi dari arah kanan. Layar otomatis kembali saat aman.</p>
+                <div class="shield-glass-card__hint">Tekan Ctrl+Alt+K untuk menonaktifkan proteksi sementara</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="demo-caption-bar">
+            <span id="demoCaption"><strong>Status Aktif:</strong> Mata charcoal mengawasi halus di balik layar tanpa mengganggu fokus kerja.</span>
+            <span>Hover notch di atas untuk buka tab <strong>Status / Kamera / Setelan</strong></span>
+          </div>
+        </div>
+
+        <!-- 4 Pillars of Kove Guard AI -->
+        <div class="bento-grid" style="margin-bottom: 34px;">
+          <article class="bento-card bento-card--span7 reveal">
+            <div>
+              <span class="bento-card__tag">01 · Edge AI Anti-Pengintip</span>
+              <h3>Deteksi Wajah Ke-2 &amp; Arah Pandang Secara Real-Time</h3>
+              <p>
+                Menggunakan model lokal <strong>OpenCV YuNet ONNX (227 KB)</strong> yang menghitung pose 5 titik wajah. Saat wajah ke-2 terdeteksi menatap layar melebihi durasi pemicu (default <code>1,0 detik</code>, dapat diatur <code>0,3–3,0 detik</code>), semua monitor langsung ditutup <strong>Frosted Glassmorphism Blur</strong> atau <strong>Mode Gelap</strong>.
+              </p>
+              <ul class="feature-list">
+                <li>
+                  <span class="feature-check" aria-hidden="true">✓</span>
+                  <span><strong>Indikator Arah &amp; Jeda Buka:</strong> Memberi tahu pengintip dari arah kiri/kanan, lalu membuka otomatis begitu aman.</span>
+                </li>
+                <li>
+                  <span class="feature-check" aria-hidden="true">✓</span>
+                  <span><strong>Kontrol Transparan &amp; Opsional:</strong> Indikator kamera aktif selalu jelas dan bisa dimatikan kapan saja lewat <kbd>Ctrl+Alt+K</kbd>.</span>
+                </li>
+              </ul>
+            </div>
+            <div class="mini-spec-strip">
+              <span class="spec-chip">Multi-Monitor Ready</span>
+              <span class="spec-chip">Ketat / Normal / Lebar</span>
+              <span class="spec-chip">Ctrl + Alt + K</span>
+            </div>
+          </article>
+
+          <article class="bento-card bento-card--span5 bento-card--accent reveal">
+            <div>
+              <span class="bento-card__tag">02 · Living Notch &amp; Peek Bar</span>
+              <h3>Ramah Mata &amp; Tidak Menghalangi Tab Fullscreen</h3>
+              <p>
+                Antarmuka Light Ceramic di tepi atas layar yang otomatis menyusut menjadi <strong>Peek Bar 58×5 px</strong> saat aplikasi dimaksimalkan.
+              </p>
+              <div class="eye-legend" aria-label="Legenda ekspresi mata Living Notch">
+                <div class="eye-legend__item">
+                  <span class="eye-swatch" aria-hidden="true"><i></i><i></i></span>
+                  <span>Aktif Memantau</span>
+                </div>
+                <div class="eye-legend__item">
+                  <span class="eye-swatch eye-swatch--orange" aria-hidden="true"><i></i><i></i></span>
+                  <span>Pengintip Terdeteksi</span>
+                </div>
+                <div class="eye-legend__item">
+                  <span class="eye-swatch eye-swatch--amber" aria-hidden="true"><i></i><i></i></span>
+                  <span>Terlalu Nunduk</span>
+                </div>
+                <div class="eye-legend__item">
+                  <span class="eye-swatch eye-swatch--sleep" aria-hidden="true"><i></i><i></i></span>
+                  <span>Dijeda / Tidur</span>
+                </div>
+              </div>
+            </div>
+            <div class="mini-spec-strip">
+              <span class="spec-chip">Hover Tanpa Klik</span>
+              <span class="spec-chip">Auto-Release Zoom/Meet</span>
+            </div>
+          </article>
+        </div>
+
+        <!-- Power Mode Explorer + Local Privacy Pipeline -->
+        <div class="power-layout" style="margin-bottom: 34px;">
+          <div class="power-explorer reveal">
+            <div class="power-tabs" role="tablist" aria-label="Pilih mode daya Kove Guard AI">
+              <button type="button" class="power-tab is-active" data-power-mode="adaptive" role="tab" aria-selected="true">Adaptif</button>
+              <button type="button" class="power-tab" data-power-mode="performance" role="tab" aria-selected="false">Cepat</button>
+              <button type="button" class="power-tab" data-power-mode="interval" role="tab" aria-selected="false">Interval</button>
+            </div>
+
+            <div class="power-detail__head">
+              <h3 class="power-detail__title" id="powerTitle">Mode Adaptif (Rekomendasi Harian)</h3>
+              <span class="power-badge" id="powerBadge">2 FPS Eco ↔ 10 FPS Boost</span>
+            </div>
+
+            <p class="power-detail__desc" id="powerDesc">
+              Saat bekerja sendirian, Kove Guard AI berjalan tenang di 2 FPS untuk menghemat CPU dan baterai. Begitu terdeteksi wajah ke-2 atau postur mulai membungkuk, frekuensi pemindaian otomatis naik secara instan.
+            </p>
+
+            <div class="fps-meter">
+              <div class="fps-meter__row">
+                <span id="powerMeterLabel">Beban Kamera Rata-rata (Standby)</span>
+                <span id="powerMeterValue">2 FPS · Hemat Baterai</span>
+              </div>
+              <div class="fps-track">
+                <div class="fps-fill" id="powerMeterFill" style="width: 24%;"></div>
+              </div>
+            </div>
+
+            <ul class="power-bullets" id="powerBullets">
+              <li>2 FPS saat hanya wajah utama yang terdeteksi.</li>
+              <li>Auto-boost 10 FPS seketika jika ada wajah tambahan, dan 5 FPS saat postur nunduk.</li>
+              <li>Ideal untuk mahasiswa nugas di kafe tanpa colokan listrik.</li>
+            </ul>
+          </div>
+
+          <div class="metrics-grid reveal">
+            <div class="metric-card">
+              <div class="metric-card__val">&lt; 100 MB</div>
+              <div class="metric-card__label">Konsumsi Memori Ringan</div>
+              <div class="metric-card__note">Berjalan ringan tanpa runtime AI berat atau server cloud</div>
+            </div>
+            <div class="metric-card">
+              <div class="metric-card__val">227 KB</div>
+              <div class="metric-card__label">Model YuNet ONNX</div>
+              <div class="metric-card__note">Detektor wajah &amp; 5 landmark lokal untuk sudut pandang &amp; postur</div>
+            </div>
+            <div class="metric-card">
+              <div class="metric-card__val" data-kove-size>46,6 MB</div>
+              <div class="metric-card__label">Installer Windows Resmi</div>
+              <div class="metric-card__note">Termasuk uninstaller bersih + proteksi otomatis Zoom/Meet</div>
+            </div>
+            <div class="metric-card">
+              <div class="metric-card__val">0 Byte</div>
+              <div class="metric-card__label">Data Dikirim ke Internet</div>
+              <div class="metric-card__note">Semua inferensi di RAM perangkat, tanpa biaya server</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 100% On-Device Privacy Pipeline -->
+        <div class="privacy-box reveal" id="privasi">
+          <div class="pipeline">
+            <div class="pipeline-step">
+              <div class="pipeline-step__num">TAHAP 01</div>
+              <h3>Webcam → RAM</h3>
+              <p>Membaca frame dari kamera bawaan laptop langsung ke RAM — tidak pernah disimpan ke SSD/HDD.</p>
+            </div>
+            <div class="pipeline-step">
+              <div class="pipeline-step__num">TAHAP 02</div>
+              <h3>Deteksi Wajah Lokal</h3>
+              <p>Model computer vision 227 KB mendeteksi jumlah wajah serta estimasi head-pose/gaze dan postur.</p>
+            </div>
+            <div class="pipeline-step">
+              <div class="pipeline-step__num">TAHAP 03</div>
+              <h3>Keputusan Cerdas</h3>
+              <p>Wajah ke-2 menatap &gt; 1 detik = ancaman; terlalu menunduk = pengingat mengatur sudut stand.</p>
+            </div>
+            <div class="pipeline-step">
+              <div class="pipeline-step__num">TAHAP 04</div>
+              <h3>Aksi &amp; Hapus Frame</h3>
+              <p>Layar langsung di-blur / notifikasi notch tampil, sementara buffer frame langsung dibuang seketika.</p>
+            </div>
+          </div>
+
+          <div class="privacy-commitments">
+            <div class="commitment-item">
+              <span class="commitment-dot" aria-hidden="true">✓</span>
+              <span>100% On-Device (Edge AI), tanpa server &amp; tanpa biaya langganan</span>
+            </div>
+            <div class="commitment-item">
+              <span class="commitment-dot" aria-hidden="true">✓</span>
+              <span>Bisa dijalankan saat Mode Pesawat / offline sepenuhnya</span>
+            </div>
+            <div class="commitment-item">
+              <span class="commitment-dot" aria-hidden="true">✓</span>
+              <span>AI opsional &amp; transparan: tombol Off/Jeda selalu siap 1 klik</span>
+            </div>
+            <div class="commitment-item">
+              <span class="commitment-dot" aria-hidden="true">✓</span>
+              <span>Otomatis lepas kamera saat Zoom, Google Meet, atau Teams aktif</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Perbandingan Kompetitor & Analisis Hemat -->
+    <section class="section" id="perbandingan">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="eyebrow">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            <span>Perbandingan Pasar &amp; Nilai Hemat</span>
+          </div>
+          <h2 class="section-title">Lebih Hemat dari Beli 3 Barang Terpisah &amp; Lintas Merek Laptop</h2>
+          <p class="section-subtitle">
+            Produk kompetitor paling banyak menggabungkan dua fungsi, sedangkan fitur privasi bawaan pabrikan hanya tersedia di seri laptop bisnis kelas atas.
+          </p>
+        </div>
+
+        <div class="savings-layout">
+          <div class="savings-chart-card reveal">
+            <h3>Perbandingan Total Biaya (dalam ribu Rupiah)</h3>
+            <p style="margin:0; font-size:0.88rem; color:var(--text-secondary);">
+              Berdasarkan rentang harga marketplace untuk sleeve, stand lipat, dan filter privasi yang dibeli terpisah.
+            </p>
+
+            <div class="savings-rows">
+              <div>
+                <div class="savings-row__head">
+                  <span>Beli Terpisah (Termurah)</span>
+                  <span>Rp 529 rb</span>
+                </div>
+                <div class="savings-track">
+                  <div class="savings-stack" style="width: 28%;">
+                    <div class="seg-sleeve" style="width: 28%;" title="Sleeve Rp 150 rb"></div>
+                    <div class="seg-stand" style="width: 19%;" title="Stand Rp 100 rb"></div>
+                    <div class="seg-filter" style="width: 53%;" title="Filter Rp 279 rb"></div>
+                  </div>
+                </div>
+              </div>
+
+              <div>
+                <div class="savings-row__head">
+                  <span>Beli Terpisah (Premium)</span>
+                  <span>Rp 1,9 jt</span>
+                </div>
+                <div class="savings-track">
+                  <div class="savings-stack" style="width: 100%;">
+                    <div class="seg-sleeve" style="width: 21%;" title="Sleeve Rp 400 rb"></div>
+                    <div class="seg-stand" style="width: 18%;" title="Stand Rp 350 rb"></div>
+                    <div class="seg-filter" style="width: 61%;" title="Filter Rp 1,15 jt"></div>
+                  </div>
+                </div>
+              </div>
+
+              <div>
+                <div class="savings-row__head">
+                  <span style="color:var(--orange);">Kove Fortress (3-in-1 + Guard AI)</span>
+                  <span style="color:var(--orange);">Rp 450 rb</span>
+                </div>
+                <div class="savings-track" style="background: var(--orange-soft); border: 1px solid var(--border-orange-soft);">
+                  <div class="savings-stack" style="width: 24%;">
+                    <div class="seg-kove" style="width: 100%;">Fortress 3-in-1</div>
+                  </div>
+                </div>
+              </div>
+
+              <div>
+                <div class="savings-row__head">
+                  <span style="color:var(--orange);">Kove Campus (Foldable + Guard AI)</span>
+                  <span style="color:var(--orange);">Rp 249 rb*</span>
+                </div>
+                <div class="savings-track" style="background: var(--orange-soft); border: 1px solid var(--border-orange-soft);">
+                  <div class="savings-stack" style="width: 14%;">
+                    <div class="seg-kove-campus" style="width: 100%;">Campus</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="savings-legend">
+              <span><i class="legend-dot" style="background:#a1a1aa;"></i> Sleeve (Rp 150–400 rb)</span>
+              <span><i class="legend-dot" style="background:#64748b;"></i> Stand (Rp 100–350 rb)</span>
+              <span><i class="legend-dot" style="background:#1e293b;"></i> Filter Privasi (Rp 279 rb–1,15 jt)</span>
+              <span><i class="legend-dot" style="background:var(--orange);"></i> Kove (dengan app AI)</span>
+            </div>
+          </div>
+
+          <div class="savings-highlights reveal">
+            <div class="savings-kpi">
+              <strong>Rp 529 rb – Rp 1,9 jt</strong>
+              <span>Total jika membeli sleeve, stand, dan filter privasi tempel secara terpisah.</span>
+            </div>
+            <div class="savings-kpi savings-kpi--accent">
+              <strong>Rp 450 rb · Kove Fortress</strong>
+              <span>Paket lengkap 3 fungsi dalam 1 barang (sleeve + stand + privacy screen) + aplikasi Kove Guard AI.</span>
+            </div>
+            <div class="savings-kpi">
+              <strong>Rp 249 rb* · Kove Campus</strong>
+              <span>Foldable 3-panel privacy screen + Kove Guard AI — lebih murah dari filter privasi tempel termurah (Rp 279 rb).</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Full 8-Row Competitor Table -->
+        <div class="spec-panel reveal">
+          <h3>Tabel Perbandingan dengan Solusi Existing di Pasar</h3>
+          <div class="table-scroll">
+            <table class="compare-table compare-table--full">
+              <thead>
+                <tr>
+                  <th>Solusi Existing</th>
+                  <th>Pelindung</th>
+                  <th>Stand</th>
+                  <th>Privasi Fisik</th>
+                  <th>Deteksi AI</th>
+                  <th>Semua Merek Laptop</th>
+                  <th>Harga</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Sleeve biasa (Bodypack, Exsport, WiWU)</td>
+                  <td>✓</td>
+                  <td>–</td>
+                  <td>–</td>
+                  <td>–</td>
+                  <td>✓</td>
+                  <td>Rp 150–400 rb</td>
+                </tr>
+                <tr>
+                  <td>Filter privasi tempel (3M, UGREEN)</td>
+                  <td>–</td>
+                  <td>–</td>
+                  <td>✓</td>
+                  <td>–</td>
+                  <td>✓</td>
+                  <td>Rp 279 rb–1,15 jt</td>
+                </tr>
+                <tr>
+                  <td>Stand lipat (Rexus, Baseus)</td>
+                  <td>–</td>
+                  <td>✓</td>
+                  <td>–</td>
+                  <td>–</td>
+                  <td>✓</td>
+                  <td>Rp 100–350 rb</td>
+                </tr>
+                <tr>
+                  <td>Sleeve + stand (MOFT Carry Sleeve)</td>
+                  <td>✓</td>
+                  <td>✓</td>
+                  <td>–</td>
+                  <td>–</td>
+                  <td>✓</td>
+                  <td>Rp 700 rb–1,1 jt</td>
+                </tr>
+                <tr>
+                  <td>Privacy hood lipat / laptop sunshade</td>
+                  <td>✓</td>
+                  <td>–</td>
+                  <td>✓</td>
+                  <td>–</td>
+                  <td>✓</td>
+                  <td>Rp 1,1 jt</td>
+                </tr>
+                <tr>
+                  <td>Fitur bawaan laptop (HP Sure View, Lenovo Glance)</td>
+                  <td>–</td>
+                  <td>–</td>
+                  <td>Sure View</td>
+                  <td>Glance</td>
+                  <td>–</td>
+                  <td>Hanya model bisnis tertentu</td>
+                </tr>
+                <tr class="compare-row-kove-soft">
+                  <td>Kove Campus (foldable + app AI)</td>
+                  <td>–</td>
+                  <td>–</td>
+                  <td>✓</td>
+                  <td>✓</td>
+                  <td>✓</td>
+                  <td>Rp 249 rb</td>
+                </tr>
+                <tr class="compare-row-kove">
+                  <td>Kove Fortress (paket lengkap)</td>
+                  <td>✓</td>
+                  <td>✓</td>
+                  <td>✓</td>
+                  <td>✓</td>
+                  <td>✓</td>
+                  <td>Rp 450 rb</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="source-footnote">
+            Sumber: harga marketplace; [6] HP Inc. (2016) &amp; Windows Central (2018); [7] Lenovo Glance. *Harga Kove Campus merupakan usulan awal.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Harga, Dua Paket & Spesifikasi Teknis Lengkap -->
+    <section class="section section--warm" id="harga">
+      <div class="container">
+        <div class="section-header section-header--center reveal">
+          <div class="eyebrow">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            <span>Dua Paket, Satu Aplikasi AI</span>
+          </div>
+          <h2 class="section-title">Keduanya Sudah Termasuk Aplikasi Kove Guard AI</h2>
+          <p class="section-subtitle">
+            Bedanya hanya di perlengkapan fisik — pilih <strong>Kove Campus</strong> jika sudah punya tas/sleeve laptop, atau <strong>Kove Fortress</strong> untuk paket 3-in-1 lengkap.
+          </p>
+        </div>
+
+        <div class="pricing-grid">
+          <article class="price-card reveal">
+            <div>
+              <span class="bento-card__tag">Paket Mahasiswa · Hemat Budget</span>
+              <h3 style="margin:0; font-size:1.35rem; color:var(--text-strong);">Kove Campus</h3>
+              <div class="price-card__amount"><span data-kove-campus-price>Rp 249.000</span><span style="font-size:0.55em;font-weight:700;color:var(--text-muted);">*</span></div>
+              <ul class="feature-list" style="margin-top: 14px;">
+                <li><span class="feature-check">✓</span><span><strong>Foldable 3-panel privacy screen</strong> (kiri, kanan, belakang — atas terbuka)</span></li>
+                <li><span class="feature-check">✓</span><span><strong>Aplikasi Kove Guard AI</strong> (+ update gratis)</span></li>
+                <li class="feature-item--excluded"><span class="feature-cross">✕</span><span>Protective sleeve PU leather (tidak termasuk)</span></li>
+                <li class="feature-item--excluded"><span class="feature-cross">✕</span><span>Stand lipat ergonomis (tidak termasuk)</span></li>
+              </ul>
+              <p class="price-card__note">
+                Cocok untuk mahasiswa yang sudah punya sleeve atau tas pelindung dan butuh privasi layar saja, dengan budget terbatas.
+              </p>
+            </div>
+            <button type="button" class="btn btn--secondary btn--lg" style="width:100%;" data-preorder-trigger data-default-product="Kove Campus">
+              Pesan Kove Campus — Rp 249 rb
+            </button>
+          </article>
+
+          <article class="price-card price-card--featured reveal">
+            <div>
+              <span class="price-card__badge">Paling Lengkap</span>
+              <span class="bento-card__tag" style="display:block;">Paket Lengkap · 3-in-1</span>
+              <h3 style="margin:0; font-size:1.35rem; color:var(--text-strong);">Kove Fortress</h3>
+              <div class="price-card__amount" data-kove-fortress-price>Rp 450.000</div>
+              <ul class="feature-list" style="margin-top: 14px;">
+                <li><span class="feature-check">✓</span><span><strong>Foldable 3-panel privacy screen</strong> (kiri, kanan, belakang — atas terbuka)</span></li>
+                <li><span class="feature-check">✓</span><span><strong>Aplikasi Kove Guard AI</strong> (+ update gratis)</span></li>
+                <li><span class="feature-check">✓</span><span><strong>Protective sleeve PU leather</strong> tahan air &amp; bantalan mikro (<span data-kove-fit>13–14 inci</span>)</span></li>
+                <li><span class="feature-check">✓</span><span><strong>Stand lipat ergonomis 15°–25°</strong> + pengunci magnet presisi &amp; garansi cacat 6 bulan</span></li>
+              </ul>
+              <p class="price-card__note">
+                Cocok untuk yang sering nugas di kafe dan ingin privasi berlapis (fisik + AI) plus postur lebih nyaman.
+              </p>
+            </div>
+            <button type="button" class="btn btn--primary btn--lg" style="width:100%;" data-preorder-trigger data-default-product="Kove Fortress">
+              Pesan Kove Fortress — Rp 450 rb
+            </button>
+          </article>
+        </div>
+
+        <!-- Standalone Software Direct Download Strip -->
+        <div class="software-download-banner reveal">
+          <div>
+            <h3>Sudah Punya Setup Sendiri? Unduh Kove Guard AI (<span data-kove-version>v0.1.0</span>) — Gratis</h3>
+            <p>
+              Aplikasi desktop Edge AI 100% lokal untuk Windows 10/11 (64-bit) · <strong data-kove-installer>KoveGuardAI-Setup-0.1.0.exe</strong> (<span data-kove-size>46,6 MB</span> + Uninstaller Resmi).
+            </p>
+          </div>
+          <button type="button" class="btn btn--primary" data-download-trigger>
+            Unduh Installer .EXE Sekarang
+          </button>
+        </div>
+
+        <!-- Dual Technical Specs -->
+        <div class="specs-grid">
+          <div class="spec-panel reveal">
+            <h3>Spesifikasi Hardware: Kove Campus &amp; Kove Fortress</h3>
+            <div class="spec-rows">
+              <div class="spec-row">
+                <span>Paket Kove Campus (Rp 249 rb*)</span>
+                <strong>Foldable 3-Panel Privacy Screen + App Guard AI</strong>
+              </div>
+              <div class="spec-row">
+                <span>Paket Kove Fortress (Rp 450 rb)</span>
+                <strong>3-in-1 (Sleeve + Stand + 3-Panel Privacy) + App Guard AI</strong>
+              </div>
+              <div class="spec-row">
+                <span>Kompatibilitas Ukuran</span>
+                <strong data-kove-fit>Laptop 13–14 inci (Lintas Merek)</strong>
+              </div>
+              <div class="spec-row">
+                <span>Material &amp; Mekanisme</span>
+                <strong>PU Leather Tahan Air + Bantalan Mikro + Magnet Presisi</strong>
+              </div>
+              <div class="spec-row">
+                <span>Sudut Stand (Kove Fortress)</span>
+                <strong>15°–25° (+ Sirkulasi Udara Bawah)</strong>
+              </div>
+              <div class="spec-row">
+                <span>Garansi</span>
+                <strong>Garansi Cacat 6 Bulan</strong>
+              </div>
+            </div>
+          </div>
+
+          <div class="spec-panel reveal">
+            <h3>Spesifikasi Software: Kove Guard AI (<span data-kove-version>v0.1.0</span>)</h3>
+            <div class="spec-rows">
+              <div class="spec-row">
+                <span>Sistem Operasi</span>
+                <strong data-kove-os>Windows 10 / 11 (64-bit)</strong>
+              </div>
+              <div class="spec-row">
+                <span>Kebutuhan Hardware</span>
+                <strong>Webcam Laptop / USB Internal</strong>
+              </div>
+              <div class="spec-row">
+                <span>Engine &amp; Model AI</span>
+                <strong>OpenCV YuNet ONNX (227 KB Lokal)</strong>
+              </div>
+              <div class="spec-row">
+                <span>Konsumsi Memori</span>
+                <strong>&lt; 100 MB RAM</strong>
+              </div>
+              <div class="spec-row">
+                <span>Mode Daya</span>
+                <strong>Adaptif (2↔10 FPS), Cepat (10 FPS), Interval</strong>
+              </div>
+              <div class="spec-row">
+                <span>Pintasan Cepat</span>
+                <strong>Ctrl + Alt + K + System Tray Control</strong>
+              </div>
+              <div class="spec-row">
+                <span>Ukuran Paket Installer</span>
+                <strong data-kove-size>46,6 MB (+ Uninstaller Resmi)</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. FAQ -->
+    <section class="section" id="faq">
+      <div class="container">
+        <div class="section-header section-header--center reveal">
+          <div class="eyebrow">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            <span>Pertanyaan Umum</span>
+          </div>
+          <h2 class="section-title">FAQ Kove Sleeve &amp; Kove Guard AI</h2>
+        </div>
+
+        <div class="faq-list">
+          <article class="faq-item is-open">
+            <button type="button" class="faq-trigger" aria-expanded="true">
+              <span>Laptop merek apa saja yang cocok memakai Kove Sleeve?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer">
+              Kove Sleeve didesain khusus untuk ukuran laptop paling umum yaitu <strong>13–14 inci lintas merek</strong> (ASUS, Lenovo, Acer, HP, MacBook Air/Pro 13–14", MSI, dan lainnya). Sementara aplikasi Kove Guard AI mendukung semua laptop Windows 10/11 dengan webcam internal maupun USB.
+            </div>
+          </article>
+
+          <article class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>Apa bedanya paket Kove Campus (Rp 249 rb) dan Kove Fortress (Rp 450 rb)?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer">
+              Keduanya sudah termasuk aplikasi <strong>Kove Guard AI</strong> dan <strong>Foldable 3-panel privacy screen</strong> (kiri, kanan, belakang — bagian atas tetap terbuka). <strong>Kove Campus (Rp 249 rb)</strong> cocok jika kamu sudah punya sleeve/tas pelindung sendiri, sedangkan <strong>Kove Fortress (Rp 450 rb)</strong> hadir lengkap 3-in-1 dengan <em>Protective Sleeve PU leather</em> dan <em>Foldable Stand 15°–25°</em>.
+            </div>
+          </article>
+
+          <article class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>Apa bedanya panel privasi Kove dengan filter privasi tempel biasa?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer">
+              Filter privasi tempel mengharuskan kamu menempel lapisan gelap yang membuat layar laptop redup terus-menerus walau sedang sendirian. Panel lipat Kove (kiri, kanan, dan panel belakang — dengan bagian atas terbuka lega) memblokir pandangan samping secara fisik tanpa meredupkan kecerahan layar dan tidak menghalangi webcam.
+            </div>
+          </article>
+
+          <article class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>Apakah Kove Guard AI merekam video atau mengirim gambar webcam ke cloud?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer">
+              Tidak pernah. Seluruh inferensi AI berjalan <strong>100% on-device di memori RAM</strong> laptopmu dengan model YuNet ONNX (227 KB). Frame langsung dihapus setelah koordinat dihitung — tanpa perekaman ke SSD/HDD, tanpa upload ke internet, dan tetap berjalan normal dalam Mode Pesawat.
+            </div>
+          </article>
+
+          <article class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>Apakah bentrok saat saya Zoom / Google Meet, atau menghalangi tab browser fullscreen?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer">
+              Tidak. Kove Guard AI otomatis mendeteksi status kamera sibuk (<code>CAMERA_BUSY</code>) dan mengalah saat Zoom/Meet/Teams memakai webcam. Selain itu, saat browser atau aplikasi dimaksimalkan/fullscreen, Living Notch otomatis menyusut menjadi <strong>Peek Bar 58 × 5 px</strong> agar seluruh tab dan search bar tetap bebas diklik.
+            </div>
+          </article>
+
+          <article class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>Bagaimana aturan Garansi 6 Bulan dan program Pre-Order Early-Bird Mahasiswa?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer">
+              Setiap unit Kove Sleeve dilengkapi <strong>garansi cacat produksi 6 bulan</strong> (termasuk pengecekan QC ketat pada engsel lipat dan pengunci magnet). Untuk mahasiswa, kami membuka program <strong>Pre-Order Early-Bird dengan harga khusus</strong> sebelum penjualan ritel reguler Rp 450.000 — klik tombol <em>Pesan Kove Sleeve</em> untuk melihat format pesanannya.
+            </div>
+          </article>
+
+          <article class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>Bagaimana jika Windows SmartScreen muncul saat memasang installer Kove Guard AI?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer">
+              Karena rilis awal <span data-kove-version>v0.1.0</span> belum memakai sertifikat code-signing komersial berbayar, Windows SmartScreen dapat menampilkan peringatan standar <em>"Windows protected your PC"</em>. Klik <strong>More info</strong> lalu pilih <strong>Run anyway</strong> untuk melanjutkan. Uninstaller resmi juga tersedia di <em>Installed Apps</em> Windows.
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. Tim Pengembang KOVE & Final CTA -->
+    <section class="section section--warm" id="tim">
+      <div class="container">
+        <div class="section-header section-header--center reveal" style="margin-bottom: 28px;">
+          <div class="eyebrow">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            <span>Di Balik KOVE · Kelompok 6 — KBT 15</span>
+          </div>
+          <h2 class="section-title" style="font-size: clamp(1.45rem, 2.4vw, 2rem);">Dirancang dari Pengalaman Nyata Mahasiswa di Surabaya</h2>
+        </div>
+
+        <div class="team-grid reveal" style="margin-bottom: 44px;">
+          <div class="team-card">
+            <div class="team-avatar">KP</div>
+            <strong>Kayla Putri M</strong>
+            <span>5026231158</span>
+          </div>
+          <div class="team-card">
+            <div class="team-avatar">NS</div>
+            <strong>Nesha Shafwana</strong>
+            <span>5026231013</span>
+          </div>
+          <div class="team-card">
+            <div class="team-avatar">KS</div>
+            <strong>Khalila Shafarayhani A</strong>
+            <span>5026231167</span>
+          </div>
+          <div class="team-card">
+            <div class="team-avatar">JF</div>
+            <strong>Jasmine Fathina H</strong>
+            <span>5026231017</span>
+          </div>
+          <div class="team-card">
+            <div class="team-avatar">PK</div>
+            <strong>Prandjani Kamilla</strong>
+            <span>5048231030</span>
+          </div>
+        </div>
+
+        <div class="cta-banner reveal" id="pesan">
+          <div class="cta-banner__copy">
+            <div class="eyebrow">
+              <span class="eyebrow-dot" aria-hidden="true"></span>
+              <span>Hardware + Software Terintegrasi</span>
+            </div>
+            <h2 class="cta-banner__title">Siap Kerja Lebih Tenang di Kafe Berikutnya?</h2>
+            <p class="cta-banner__desc">
+              Pilih <strong>Kove Campus (<span data-kove-campus-price>Rp 249.000</span>*)</strong> untuk privasi foldable + AI, atau paket lengkap 3-in-1 <strong>Kove Fortress (<span data-kove-fortress-price>Rp 450.000</span>)</strong> — keduanya sudah termasuk <strong>Kove Guard AI</strong> gratis.
+            </p>
+          </div>
+          <div class="cta-banner__actions">
+            <div style="display:flex; flex-wrap:wrap; gap:10px;">
+              <button type="button" class="btn btn--primary btn--lg" data-preorder-trigger data-default-product="Kove Fortress">Pesan Kove Sleeve</button>
+              <button type="button" class="btn btn--secondary btn--lg" data-download-trigger>Unduh Guard AI</button>
+            </div>
+            <span class="cta-release-meta">
+              <span data-kove-fit>Laptop 13–14 inci</span> · Garansi Cacat 6 Bulan · Kove Guard AI <span data-kove-version>v0.1.0</span>
+            </span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <a href="#top" class="brand">
+        <img src="logo-kove.svg" alt="Logo KOVE" class="brand__logo brand__logo--arch">
+        <span>KOVE</span>
+      </a>
+
+      <div class="footer__links">
+        <a href="#sleeve">Kove Sleeve</a>
+        <a href="#guard-ai">Guard AI</a>
+        <a href="#perbandingan">Perbandingan</a>
+        <a href="#harga">Harga</a>
+        <a href="#faq">FAQ</a>
+        <a href="#top" id="footerGithubLink" style="display:none;" target="_blank" rel="noopener noreferrer">GitHub Releases</a>
+      </div>
+
+      <div class="footer__copy">
+        © <span data-kove-year>2026</span> KOVE · Kelompok 6 — KBT 15 · Kove Sleeve &amp; Kove Guard AI
+      </div>
+    </div>
+  </footer>
+
+  <!-- Full-Viewport Frosted Glassmorphism Privacy Shield Demo Overlay -->
+  <div class="full-shield-demo" id="fullShieldOverlay" role="dialog" aria-modal="true" aria-labelledby="fullShieldTitle" aria-hidden="true">
+    <div class="full-shield-card">
+      <div class="shield-glass-card__bar"></div>
+      <h2 id="fullShieldTitle">Kove Guard AI — Layar Dilindungi</h2>
+      <p>
+        Ini adalah simulasi tampilan <strong>Frosted Glassmorphism Privacy Shield</strong> yang langsung menutup semua monitormu ketika ada orang lain melirik layar dari belakang.
+      </p>
+      <p style="font-size: 0.85rem; color: var(--orange); font-weight: 700;">
+        Klik di mana saja, tekan Esc, atau tekan Ctrl+Alt+K untuk kembali melihat halaman.
+      </p>
+      <button type="button" class="btn btn--primary" id="closeFullShieldBtn">Tutup Simulasi Shield</button>
+    </div>
+  </div>
+
+  <!-- Modal 1: Pre-Order / Pesan Kove Sleeve -->
+  <div class="modal-backdrop" id="preorderModal" role="dialog" aria-modal="true" aria-labelledby="preorderModalTitle" aria-hidden="true">
+    <div class="modal-card">
+      <div class="modal-card__head">
+        <div>
+          <h2 class="modal-card__title" id="preorderModalTitle">Pesan Paket Kove Sleeve</h2>
+          <p style="margin: 4px 0 0; font-size: 0.88rem; color: var(--text-secondary);">Pilih Kove Campus (Rp 249 rb) atau Kove Fortress (Rp 450 rb) — keduanya termasuk Kove Guard AI.</p>
+        </div>
+        <button type="button" class="modal-close" id="closePreorderBtn" aria-label="Tutup jendela pemesanan">×</button>
+      </div>
+
+      <div class="preorder-group">
+        <span class="preorder-label">1. Pilih Paket Produk</span>
+        <div class="preorder-options">
+          <button type="button" class="preorder-opt-btn" data-product-variant="Kove Campus">
+            Kove Campus — <span data-kove-campus-price>Rp 249.000</span>*
+            <span>Foldable 3-panel privacy + Kove Guard AI</span>
+          </button>
+          <button type="button" class="preorder-opt-btn is-active" data-product-variant="Kove Fortress">
+            Kove Fortress — <span data-kove-fortress-price>Rp 450.000</span>
+            <span>Paket lengkap 3-in-1 + Kove Guard AI</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="preorder-group">
+        <span class="preorder-label">2. Pilih Ukuran Laptop</span>
+        <div class="preorder-options">
+          <button type="button" class="preorder-opt-btn" data-lap-size="13 inci">
+            Laptop 13 Inci
+            <span>MacBook Air/Pro 13", Zenbook, dll.</span>
+          </button>
+          <button type="button" class="preorder-opt-btn is-active" data-lap-size="14 inci">
+            Laptop 14 Inci
+            <span>ThinkPad, IdeaPad, Vivobook, dll.</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="preorder-group">
+        <span class="preorder-label">3. Pilih Program Pemesanan</span>
+        <div class="preorder-options">
+          <button type="button" class="preorder-opt-btn is-active" data-order-tier="Early-Bird Mahasiswa">
+            Pre-Order Early-Bird
+            <span>Harga khusus mahasiswa</span>
+          </button>
+          <button type="button" class="preorder-opt-btn" data-order-tier="Reguler">
+            Harga Reguler
+            <span>Garansi cacat 6 bulan</span>
+          </button>
+        </div>
+      </div>
+
+      <span class="preorder-label">Format Ringkasan Pesanan</span>
+      <div class="preorder-summary-box" id="preorderSummaryText"></div>
+
+      <div class="modal-actions">
+        <button type="button" class="btn btn--primary" id="copyPreorderBtn">Salin Format Pesanan</button>
+        <a href="#" class="btn btn--primary" id="waPreorderBtn" style="display: none;" target="_blank" rel="noopener noreferrer">Kirim via WhatsApp</a>
+        <a href="#" class="btn btn--secondary" id="shopeeLinkBtn" style="display: none;" target="_blank" rel="noopener noreferrer">Shopee</a>
+        <a href="#" class="btn btn--secondary" id="tokopediaLinkBtn" style="display: none;" target="_blank" rel="noopener noreferrer">Tokopedia</a>
+        <a href="#" class="btn btn--secondary" id="tiktokLinkBtn" style="display: none;" target="_blank" rel="noopener noreferrer">TikTok Shop</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal 2: Download Kove Guard AI -->
+  <div class="modal-backdrop" id="downloadModal" role="dialog" aria-modal="true" aria-labelledby="downloadModalTitle" aria-hidden="true">
+    <div class="modal-card">
+      <div class="modal-card__head">
+        <div>
+          <h2 class="modal-card__title" id="downloadModalTitle">Unduh Kove Guard AI</h2>
+          <p style="margin: 4px 0 0; font-size: 0.88rem; color: var(--text-secondary);">Aplikasi pendamping Edge AI lokal untuk Windows 10 / 11 (64-bit).</p>
+        </div>
+        <button type="button" class="modal-close" id="closeDownloadModalBtn" aria-label="Tutup jendela unduhan">×</button>
+      </div>
+
+      <div class="modal-meta">
+        <span class="spec-chip" data-kove-installer>KoveGuardAI-Setup-0.1.0.exe</span>
+        <span class="spec-chip" data-kove-size>46,6 MB</span>
+        <span class="spec-chip" data-kove-version>v0.1.0</span>
+      </div>
+
+      <div class="modal-box" id="modalDynamicStatus"></div>
+
+      <div class="modal-box">
+        <strong>Catatan Instalasi Windows SmartScreen:</strong><br>
+        Bila muncul layar biru <em>"Windows protected your PC"</em> pada rilis awal ini, pilih <strong>More info → Run anyway</strong>. Setelah terpasang, akses fitur melalui Living Notch di tengah atas layar atau System Tray.
+      </div>
+
+      <div class="modal-actions" id="modalActions">
+        <a href="#" class="btn btn--primary" id="modalDirectDownloadBtn" download style="display: none;">Klik di Sini Jika Unduhan Belum Mulai</a>
+        <button type="button" class="btn btn--secondary" id="modalCloseFooterBtn">Mengerti, Tutup</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="site-config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

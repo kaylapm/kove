@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <!-- Official KOVE Arch Mark with Center Guard Dot -->
+  <path
+    d="M11 58V29C11 16.2975 20.402 6 32 6C43.598 6 53 16.2975 53 29V58H41.5V30.5C41.5 23.0442 37.2467 17.5 32 17.5C26.7533 17.5 22.5 23.0442 22.5 30.5V58H11Z"
+    fill="#141416"
+  />
+  <circle cx="32" cy="40" r="3.4" fill="#141416"/>
+</svg>

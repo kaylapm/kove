@@ -1,0 +1,20 @@
+# Abaikan file desktop Python & build lokal agar deploy Vercel hanya mengunggah web/ (~51 MB)
+.venv/
+.pytest_cache/
+__pycache__/
+*.pyc
+assets/
+build/
+dist/
+dist_installer/
+kove_guard/
+scripts/
+tests/
+*.py
+*.ps1
+*.iss
+*.spec
+*.md
+pyproject.toml
+requirements.txt
+.gitignore
